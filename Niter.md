@@ -31,4 +31,3 @@ Can be dyed in any color.
 
 Changes opacity from transparent to opaque based on redstone power.
 
-Crafting with Niter
