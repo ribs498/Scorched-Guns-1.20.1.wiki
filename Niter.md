@@ -26,6 +26,9 @@ Cold Packs: Puts our players on fire, and provides temporary fire resistance.
 Niter Glass:
 
 Combine niter blocks with glass blocks in a crafting table.
+
 Can be dyed in any color.
+
 Changes opacity from transparent to opaque based on redstone power.
+
 Crafting with Niter
