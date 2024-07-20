@@ -17,17 +17,11 @@ Place on the side of the vent collector.
 Collects niter dust automatically.
 
 ## Uses of Niter
-Gunpowder: 
+Gunpowder
 
-Essential for crafting ammunition.
+Choke Bombs: Creates a area of effect that puts out fires.
 
-Choke Bombs: 
-
-Creates a area of effect that puts out fires.
-
-Cold Packs: 
-
-Puts our players on fire, and provides temporary fire resistance.
+Cold Packs: Puts our players on fire, and provides temporary fire resistance.
 
 Niter Glass:
 
