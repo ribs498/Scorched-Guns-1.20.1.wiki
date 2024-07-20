@@ -18,9 +18,9 @@ Collects niter dust automatically.
 # Gunpowder: 
 Essential for crafting ammunition.
 # Choke Bombs: 
-Creates a smoke screen to obscure vision.
+Creates a area of effect that puts out fires.
 # Cold Packs: 
-Useful for cooling effects or crafting.
+Puts our players on fire, and provides temporary fire resistance.
 # Niter Glass:
 Combine niter blocks with glass blocks in a crafting table.
 Can be dyed in any color.
