@@ -20,12 +20,15 @@ Collects niter dust automatically.
 Gunpowder: 
 
 Essential for crafting ammunition.
+
 Choke Bombs: 
 
 Creates a area of effect that puts out fires.
+
 Cold Packs: 
 
 Puts our players on fire, and provides temporary fire resistance.
+
 Niter Glass:
 
 Combine niter blocks with glass blocks in a crafting table.
