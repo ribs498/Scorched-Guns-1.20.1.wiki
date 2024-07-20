@@ -1,5 +1,5 @@
 ## Obtaining Niter
-#Geothermal Vents:
+# Geothermal Vents:
 
 Found in the ocean.
 Must be waterlogged and placed on top of a magma block.
@@ -15,13 +15,13 @@ Place on the side of the vent collector.
 Collects niter dust automatically.
 
 ## Uses of Niter
-#Gunpowder: 
+# Gunpowder: 
 Essential for crafting ammunition.
-#Choke Bombs: 
+# Choke Bombs: 
 Creates a smoke screen to obscure vision.
-#Cold Packs: 
+# Cold Packs: 
 Useful for cooling effects or crafting.
-#Niter Glass:
+# Niter Glass:
 Combine niter blocks with glass blocks in a crafting table.
 Can be dyed in any color.
 Changes opacity from transparent to opaque based on redstone power.
