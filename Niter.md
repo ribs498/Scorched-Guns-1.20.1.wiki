@@ -5,7 +5,7 @@ Found in the ocean.
 Must be waterlogged and placed on top of a magma block.
 When active, emits smoke particles from the top and spawns layers of niter around it.
 
-##Collecting Niter:
+## Collecting Niter:
 
 Vent Collector Block:
 Place on top of an active geothermal vent.
