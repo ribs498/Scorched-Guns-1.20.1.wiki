@@ -1,1 +1,0 @@
-Info about the resources of the mod
